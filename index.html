@@ -45,7 +45,8 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:16px;paddi
 .links a{text-decoration:none;color:var(--muted);font-size:.95rem}
 .links a:hover{color:var(--mint)}
 .hero{text-align:center;padding:84px 0 64px}
-.hero .logo{width:150px;height:150px;border-radius:50%;box-shadow:0 0 60px rgba(232,196,118,.35),0 0 120px rgba(123,94,167,.35)}
+@keyframes pulseGolden{0%{box-shadow:0 0 15px rgba(255,215,0,.4)}50%{box-shadow:0 0 35px rgba(255,215,0,.8)}100%{box-shadow:0 0 15px rgba(255,215,0,.4)}}
+.hero .logo{width:150px;height:150px;border-radius:50%;border:3px solid white;object-fit:cover;animation:pulseGolden 8s infinite ease-in-out;box-shadow:0 0 20px rgba(255,215,0,.6)}
 .kicker{letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-size:.78rem;margin:28px 0 10px}
 h1{font-family:"Cormorant Garamond",serif;font-size:clamp(3rem,8vw,5.2rem);line-height:1.05;margin:0;font-weight:600}
 .tagline{font-size:clamp(1.05rem,2.6vw,1.35rem);color:var(--muted);max-width:720px;margin:20px auto 8px}
@@ -87,7 +88,7 @@ footer{border-top:1px solid var(--line);padding:38px 0 46px;color:var(--muted);f
 footer .row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 footer a{color:var(--muted);text-decoration:none;margin-right:16px}
 footer a:hover{color:var(--mint)}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.card{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.card{transition:none}.hero .logo{animation:none}}
 </style>
 </head>
 <body>
