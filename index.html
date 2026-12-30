@@ -18,6 +18,7 @@
 <meta name="twitter:description" content="Cosmic soundscapes for deep sleep, quiet reading and deep focus, by Lucian Neacsu." />
 <meta name="twitter:image" content="https://zen-sounds.cc/profile.png" />
 <link rel="icon" type="image/png" href="profile.png" />
+<link rel="preload" as="image" href="hero-bg.svg" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -44,7 +45,8 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:16px;paddi
 .links{display:flex;gap:22px;flex-wrap:wrap}
 .links a{text-decoration:none;color:var(--muted);font-size:.95rem}
 .links a:hover{color:var(--mint)}
-.hero{text-align:center;padding:84px 0 64px}
+.hero{position:relative;isolation:isolate;text-align:center;padding:96px 0 88px}
+.hero::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);z-index:-1;background:linear-gradient(180deg,rgba(5,11,10,.66) 0%,rgba(5,11,10,.58) 42%,rgba(5,11,10,.86) 80%,var(--bg) 100%),url("hero-bg.svg") center/cover no-repeat}
 @keyframes pulseGolden{0%{box-shadow:0 0 15px rgba(255,215,0,.4)}50%{box-shadow:0 0 35px rgba(255,215,0,.8)}100%{box-shadow:0 0 15px rgba(255,215,0,.4)}}
 .hero .logo{width:150px;height:150px;border-radius:50%;border:3px solid white;object-fit:cover;animation:pulseGolden 8s infinite ease-in-out;box-shadow:0 0 20px rgba(255,215,0,.6)}
 .kicker{letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-size:.78rem;margin:28px 0 10px}
